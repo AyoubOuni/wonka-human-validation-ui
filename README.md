@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Wonka AI — Human Validation UI Generator (Tech task)
 
 This repository is a **minimal end-to-end prototype** that generates a **human validation UI** from an **AI agent definition** (system prompt, prompt placeholders, tools, and a suggested output), using **Anthropic**.
