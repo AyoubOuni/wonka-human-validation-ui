@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wonka AI — Human Validation UI Generator (Tech task)
 
 This repository is a **minimal end-to-end prototype** that generates a **human validation UI** from an **AI agent definition** (system prompt, prompt placeholders, tools, and a suggested output), using **Anthropic**.
@@ -65,3 +66,7 @@ Set keys in `backend/.env` (never commit them):
 - **Implementation**: `backend/server.js` + `frontend/src/*`.
 - **UI screenshot**: run the app and take a screenshot after generating a UI (local mode works without keys).
 
+=======
+# wonka-human-validation-ui
+End-to-end AI Human Validation UI Generator (React + Node.js + LLM) for transforming agent definitions into editable validation interfaces.
+>>>>>>> 0e636fc1330308a9613f334ef7611bb28cdbe7cc
