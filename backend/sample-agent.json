@@ -1,0 +1,44 @@
+{
+  "agentName": "Customer Support Agent",
+  "systemPrompt": "You are an agent for customer support.",
+  "userPromptPlaceholders": {
+    "generic_instructions": "Always be polite and concise.",
+    "customer_mail": "Hello, I want to update my phone number and billing plan.",
+    "similar_questions_responses": "Example past answer about updating account information."
+  },
+  "availableTools": [
+    {
+      "name": "update_customer_budget_billing_plan",
+      "description": "Updates the customer budget billing plan",
+      "parameters": [
+        {
+          "name": "new_bbp",
+          "type": "number",
+          "required": true,
+          "value": 52
+        }
+      ]
+    },
+    {
+      "name": "update_customer_contact_info",
+      "description": "Updates customer contact information",
+      "parameters": [
+        {
+          "name": "email_address",
+          "type": "string",
+          "required": false,
+          "value": "newmail@example.com"
+        },
+        {
+          "name": "phone_number",
+          "type": "string",
+          "required": false,
+          "value": "+33 612345678"
+        }
+      ]
+    }
+  ],
+  "aiResult": {
+    "suggestedReply": "Thank you for your message. We can update your contact information and billing plan."
+  }
+}
